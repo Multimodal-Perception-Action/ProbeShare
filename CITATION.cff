@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use ProbeShare in your research, please cite the paper."
+title: "ProbeShare: Probing a Few, Sharing Across Many for Fast World-Model Planning"
+version: 0.1.0
+type: software
+authors:
+  - family-names: Kang
+    given-names: Zejian
+  - family-names: Lin
+    given-names: Xiantao
+  - family-names: Chen
+    given-names: Zekai
+  - family-names: Shen
+    given-names: Boyang
+  - family-names: Ma
+    given-names: Mingyu
+  - family-names: Zheng
+    given-names: Shengwen
+  - family-names: Guo
+    given-names: Chengtai
+  - family-names: Huang
+    given-names: Xiangru
+license: MIT
+repository-code: "https://github.com/Multimodal-Perception-Action/ProbeShare"
+url: "https://arxiv.org/abs/2611.24229"

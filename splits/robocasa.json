@@ -1,0 +1,722 @@
+[
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000093",
+    "scene": "59:22",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000052",
+    "scene": "44:13",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000006",
+    "scene": "43:15",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000080",
+    "scene": "21:51",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000005",
+    "scene": "13:46",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000069",
+    "scene": "51:33",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000061",
+    "scene": "39:27",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000000",
+    "scene": "42:42",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000038",
+    "scene": "51:46",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000056",
+    "scene": "24:25",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000053",
+    "scene": "52:59",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000027",
+    "scene": "11:44",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000029",
+    "scene": "38:56",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000066",
+    "scene": "24:41",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000048",
+    "scene": "33:22",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000051",
+    "scene": "12:41",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000085",
+    "scene": "29:35",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000079",
+    "scene": "46:45",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000104",
+    "scene": "56:13",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000020",
+    "scene": "39:28",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000003",
+    "scene": "16:39",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000036",
+    "scene": "39:27",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000008",
+    "scene": "31:39",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000059",
+    "scene": "55:26",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000017",
+    "scene": "56:34",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000016",
+    "scene": "43:35",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000023",
+    "scene": "38:13",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000049",
+    "scene": "43:31",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000050",
+    "scene": "58:54",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000087",
+    "scene": "42:26",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000096",
+    "scene": "42:26",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000068",
+    "scene": "42:42",
+    "split": "train"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000044",
+    "scene": "57:34",
+    "split": "calibration"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000004",
+    "scene": "54:53",
+    "split": "calibration"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000045",
+    "scene": "55:34",
+    "split": "calibration"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000072",
+    "scene": "46:40",
+    "split": "calibration"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000091",
+    "scene": "24:57",
+    "split": "calibration"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000011",
+    "scene": "37:14",
+    "split": "calibration"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000094",
+    "scene": "34:51",
+    "split": "calibration"
+  },
+  {
+    "task": "CoffeeSetupMug",
+    "episode": "episode_000083",
+    "scene": "55:57",
+    "split": "calibration"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000055",
+    "scene": "47:36",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000007",
+    "scene": "42:15",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000040",
+    "scene": "29:47",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000009",
+    "scene": "23:43",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000037",
+    "scene": "35:48",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000098",
+    "scene": "60:18",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000057",
+    "scene": "33:58",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000100",
+    "scene": "54:15",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000054",
+    "scene": "47:11",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000056",
+    "scene": "35:57",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000026",
+    "scene": "31:12",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000052",
+    "scene": "58:48",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000046",
+    "scene": "31:48",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000029",
+    "scene": "25:53",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000053",
+    "scene": "25:40",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000064",
+    "scene": "31:47",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000027",
+    "scene": "39:31",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000038",
+    "scene": "45:23",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000061",
+    "scene": "45:38",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000071",
+    "scene": "17:42",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000022",
+    "scene": "36:24",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000095",
+    "scene": "15:30",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000033",
+    "scene": "53:50",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000074",
+    "scene": "57:29",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000090",
+    "scene": "25:25",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000005",
+    "scene": "12:13",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000001",
+    "scene": "54:34",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000066",
+    "scene": "42:24",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000041",
+    "scene": "20:56",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000067",
+    "scene": "17:12",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000000",
+    "scene": "16:17",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000034",
+    "scene": "35:38",
+    "split": "train"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000018",
+    "scene": "39:13",
+    "split": "calibration"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000092",
+    "scene": "25:47",
+    "split": "calibration"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000004",
+    "scene": "46:42",
+    "split": "calibration"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000077",
+    "scene": "14:32",
+    "split": "calibration"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000051",
+    "scene": "44:29",
+    "split": "calibration"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000006",
+    "scene": "47:21",
+    "split": "calibration"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000028",
+    "scene": "31:36",
+    "split": "calibration"
+  },
+  {
+    "task": "OpenDrawer",
+    "episode": "episode_000079",
+    "scene": "34:39",
+    "split": "calibration"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000009",
+    "scene": "59:44",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000006",
+    "scene": "36:34",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000082",
+    "scene": "16:53",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000030",
+    "scene": "47:19",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000070",
+    "scene": "50:25",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000098",
+    "scene": "20:54",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000026",
+    "scene": "40:21",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000024",
+    "scene": "49:47",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000062",
+    "scene": "23:32",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000041",
+    "scene": "46:30",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000099",
+    "scene": "54:44",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000105",
+    "scene": "34:35",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000048",
+    "scene": "50:51",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000016",
+    "scene": "48:49",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000051",
+    "scene": "18:49",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000008",
+    "scene": "18:35",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000017",
+    "scene": "50:11",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000072",
+    "scene": "55:21",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000085",
+    "scene": "41:40",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000049",
+    "scene": "59:22",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000042",
+    "scene": "28:35",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000083",
+    "scene": "55:23",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000005",
+    "scene": "23:60",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000003",
+    "scene": "51:35",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000043",
+    "scene": "14:56",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000080",
+    "scene": "39:40",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000068",
+    "scene": "11:59",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000076",
+    "scene": "54:28",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000086",
+    "scene": "37:12",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000090",
+    "scene": "45:49",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000067",
+    "scene": "24:32",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000032",
+    "scene": "11:41",
+    "split": "train"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000037",
+    "scene": "41:24",
+    "split": "calibration"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000034",
+    "scene": "32:25",
+    "split": "calibration"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000056",
+    "scene": "31:20",
+    "split": "calibration"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000081",
+    "scene": "58:15",
+    "split": "calibration"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000069",
+    "scene": "32:19",
+    "split": "calibration"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000064",
+    "scene": "35:23",
+    "split": "calibration"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000096",
+    "scene": "34:56",
+    "split": "calibration"
+  },
+  {
+    "task": "PickPlaceCounterToCabinet",
+    "episode": "episode_000029",
+    "scene": "49:16",
+    "split": "calibration"
+  }
+]

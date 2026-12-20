@@ -1,0 +1,74 @@
+{
+  "reach": {
+    "A": {
+      "scene": 8,
+      "seed": 8
+    },
+    "B": {
+      "scene": 8,
+      "seed": 9
+    },
+    "C": {
+      "scene": 9,
+      "seed": 8
+    },
+    "D": {
+      "scene": 9,
+      "seed": 9
+    }
+  },
+  "object-reach": {
+    "A": {
+      "scene": 8,
+      "seed": 13
+    },
+    "B": {
+      "scene": 8,
+      "seed": 14
+    },
+    "C": {
+      "scene": 9,
+      "seed": 13
+    },
+    "D": {
+      "scene": 9,
+      "seed": 14
+    }
+  },
+  "obstacle": {
+    "A": {
+      "scene": 8,
+      "seed": 8
+    },
+    "B": {
+      "scene": 8,
+      "seed": 9
+    },
+    "C": {
+      "scene": 9,
+      "seed": 8
+    },
+    "D": {
+      "scene": 9,
+      "seed": 9
+    }
+  },
+  "push": {
+    "A": {
+      "scene": 8,
+      "seed": 8
+    },
+    "B": {
+      "scene": 8,
+      "seed": 9
+    },
+    "C": {
+      "scene": 9,
+      "seed": 8
+    },
+    "D": {
+      "scene": 9,
+      "seed": 9
+    }
+  }
+}

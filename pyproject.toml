@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probeshare"
+version = "0.1.0"
+description = "Adaptive probe sharing for latent world-model planning"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6", "numpy>=1.26", "scipy>=1.11"]
+
+[project.urls]
+Repository = "https://github.com/Multimodal-Perception-Action/ProbeShare"
+Paper = "https://arxiv.org/abs/2611.24229"
+Issues = "https://github.com/Multimodal-Perception-Action/ProbeShare/issues"
+
+[tool.setuptools]
+packages = ["probeshare"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

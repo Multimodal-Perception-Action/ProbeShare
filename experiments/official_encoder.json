@@ -1,0 +1,10 @@
+{
+  "official_archive_bytes": 30238058912,
+  "official_header_name": "latest.pth/data.pkl",
+  "official_header_sha256": "97f6ec805a80c61067c97ff995861f4ab6f23d8f6275b134d481866201906e1b",
+  "target_encoder": {
+    "tensors": 590,
+    "parameters": 1845216768,
+    "weights_sha256": "d287fecfd8a1fd3530bde7da7f53386f94b247f379b051b589292fc5adb35eea"
+  }
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "bytes": 4070931566,
+    "path": "checkpoints/cooldown_1b_300k.pth.tar",
+    "sha256": "76011b30cfb39c7b5984293be6813c4b5ce4e87243992cc215a394f29aad0e5e",
+    "official_url": "https://dl.fbaipublicfiles.com/robojepa/wm/wm-1b/cooldown_1b_300k.pth.tar"
+  },
+  {
+    "bytes": 7381011296,
+    "path": "checkpoints/vjepa2_1_vitG_target_only.pt",
+    "sha256": "85244830a20169456eb7334cd57ea7cd1244e978f5d07eb93a2522954130644a",
+    "official_url": "https://dl.fbaipublicfiles.com/vjepa2/vjepa2_1_vitG_384.pt",
+    "note": "bytes and sha256 describe the serialized evaluation copy of target_encoder. For a freshly extracted official state verify all named tensors against experiments/official_encoder.json independently of the container bytes."
+  }
+]
