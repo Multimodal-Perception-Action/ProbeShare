@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 222" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">Mean episode planning time on an NVIDIA A800</title>
+  <desc id="chart-desc">Times in seconds for dense CEM and ProbeShare. Each bar starts at zero and shows the speedup, scaled to the largest value. Reach: 1,402.1 s to 14.4 s, 97.4×. Object Reach (mug): 1,390.3 s to 10.8 s, 128.9×. Obstacle: 24,941.7 s to 569.0 s, 43.8×. Push: 25,728.4 s to 535.4 s, 48.1×.</desc>
+  <style>
+    text { font: 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #1f2937; font-variant-numeric: tabular-nums; }
+    .head { fill: #475569; font-size: 15px; font-weight: 600; }
+    .task { font-weight: 600; }
+    .value { font-weight: 700; fill: #245ca6; }
+    .bar { fill: #326bb5; }
+    .track { fill: #e8eef6; }
+    .line { stroke: #d7e0eb; stroke-width: 1; }
+    .paper { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; } .head { fill: #a5b7ca; } .value { fill: #8dc1ff; }
+      .bar { fill: #619feb; } .track { fill: #25344a; } .line { stroke: #303d4c; } .paper { fill: #0d1117; }
+    }
+  </style>
+  <rect class="paper" width="832" height="222" rx="8"/>
+  <text x="12" y="25" class="head" text-anchor="start">RoboCasa task</text>
+  <text x="302" y="25" class="head" text-anchor="end">Dense CEM</text>
+  <text x="447" y="25" class="head" text-anchor="end">ProbeShare</text>
+  <text x="820" y="25" class="head" text-anchor="end">Speedup</text>
+  <g>
+    <line x1="12" y1="40" x2="820" y2="40" class="line"/>
+    <text x="12" y="68" class="task">Reach</text>
+    <text x="302" y="68" text-anchor="end">1,402.1 s</text>
+    <text x="447" y="68" text-anchor="end">14.4 s</text>
+    <rect class="track" x="484" y="56" width="252" height="12" rx="3"/>
+    <rect class="bar" x="484" y="56" width="190.42" height="12" rx="3"/>
+    <text x="820" y="68" class="value" text-anchor="end">97.4×</text>
+  </g>
+  <g>
+    <line x1="12" y1="85" x2="820" y2="85" class="line"/>
+    <text x="12" y="113" class="task">Object Reach (mug)</text>
+    <text x="302" y="113" text-anchor="end">1,390.3 s</text>
+    <text x="447" y="113" text-anchor="end">10.8 s</text>
+    <rect class="track" x="484" y="101" width="252" height="12" rx="3"/>
+    <rect class="bar" x="484" y="101" width="252.00" height="12" rx="3"/>
+    <text x="820" y="113" class="value" text-anchor="end">128.9×</text>
+  </g>
+  <g>
+    <line x1="12" y1="130" x2="820" y2="130" class="line"/>
+    <text x="12" y="158" class="task">Obstacle</text>
+    <text x="302" y="158" text-anchor="end">24,941.7 s</text>
+    <text x="447" y="158" text-anchor="end">569.0 s</text>
+    <rect class="track" x="484" y="146" width="252" height="12" rx="3"/>
+    <rect class="bar" x="484" y="146" width="85.63" height="12" rx="3"/>
+    <text x="820" y="158" class="value" text-anchor="end">43.8×</text>
+  </g>
+  <g>
+    <line x1="12" y1="175" x2="820" y2="175" class="line"/>
+    <text x="12" y="203" class="task">Push</text>
+    <text x="302" y="203" text-anchor="end">25,728.4 s</text>
+    <text x="447" y="203" text-anchor="end">535.4 s</text>
+    <rect class="track" x="484" y="191" width="252" height="12" rx="3"/>
+    <rect class="bar" x="484" y="191" width="94.04" height="12" rx="3"/>
+    <text x="820" y="203" class="value" text-anchor="end">48.1×</text>
+  </g>
+</svg>
