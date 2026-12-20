@@ -1,6 +1,6 @@
 # Training the action metric
 
-ProbeShare fits a scene-conditioned metric from frozen RoboJEPA predictions. For evaluation alone, use `weights/action_response.pt`. The steps below start from `weights/initialization.pt` and reproduce the metric-fitting stage. Complete the [environment and weight setup](evaluation.md) first.
+ProbeShare fits a scene-conditioned metric from frozen RoboJEPA predictions. For evaluation alone, use `weights/action_response.pt`. The steps below start from `weights/initialization.pt` and reproduce the metric-fitting stage. Complete the [environment and weight setup](evaluation.md) first. The encoder runs in BF16. For a direct comparison, reuse the same encoded windows and teacher labels across training runs. Hardware and numerical kernels can affect the last digits of newly computed features.
 
 ## Prepare the trajectories
 
