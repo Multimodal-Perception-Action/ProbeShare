@@ -36,11 +36,9 @@ The planner reuses probes across rounds of the cross-entropy method (CEM). When 
 
 ## RoboCasa demonstrations
 
-<p align="center">
-  <a href="media/ProbeShare_Demo.mp4"><img src="media/demo.gif" alt="Dense CEM and ProbeShare move a mug toward the same goal in a simulated five-action Object Reach episode." width="100%"></a>
-</p>
+https://github.com/user-attachments/assets/6a26df5a-3633-4f55-91bf-afa5b82fc373
 
-The preview synchronizes the two planners by action step and omits the wait between actions. The full video covers four simulated tasks and includes an Obstacle comparison at similar planning budgets. [Download MP4](media/ProbeShare_Demo.mp4?raw=true) (57 s, 5.2 MB).
+The video compares ProbeShare and dense CEM on four simulated tasks, including an Obstacle trial at similar planning budgets. The side-by-side replays align executed actions and omit planning delays. [Download MP4](media/ProbeShare_Demo.mp4?raw=true) (57 s, 5.2 MB).
 
 ## Installation
 
